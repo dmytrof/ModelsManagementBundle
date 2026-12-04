@@ -12,9 +12,8 @@
 namespace Dmytrof\ModelsManagementBundle\DependencyInjection;
 
 use Dmytrof\ModelsManagementBundle\Manager\ManagerInterface;
-use Symfony\Component\DependencyInjection\{ContainerBuilder, Loader};
+use Symfony\Component\DependencyInjection\{ContainerBuilder, Extension\Extension, Loader};
 use Symfony\Component\Config\FileLocator;
-use Symfony\Component\HttpKernel\DependencyInjection\Extension;
 
 class DmytrofModelsManagementExtension extends Extension
 {
